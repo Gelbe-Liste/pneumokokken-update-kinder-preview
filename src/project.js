@@ -56,7 +56,7 @@ export const project = {
     analyticsPage: "med-i-scroll-pneumokokken-update-kinder", // Legacy-Alias
     analyticsChapter1: "paediatrie-impfpraevention", // Legacy-Alias
     projectId: "pneumokokken-update-kinder",
-    contentVersion: "v0.32",
+    contentVersion: "v0.43",
     analytics: {
       page: "med.i.scroll | Pneumokokken-Impfung bei Kindern",
       pageType: "med.i.scroll",
@@ -120,6 +120,11 @@ export const project = {
       id: "EMA-1",
       text: "European Medicines Agency: Vaxneuvance – EPAR. Produktinformation, Zusammensetzung, Indikationen und pädiatrische Daten.",
       url: "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxneuvance"
+    },
+    {
+      id: "EMA-2",
+      text: "European Medicines Agency: Prevenar 20 – EPAR. Produktinformation, Abschnitt 2 (qualitative und quantitative Zusammensetzung).",
+      url: "https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20"
     },
   ],
 
@@ -189,9 +194,9 @@ export const project = {
       ],
       quote: "Eine vollständige und möglichst frühzeitige Immunisierung bleibt ein zentrales Versorgungsziel. [6,7]",
       bullets: [
-        "Zur medizinischen Einordnung: 685 gemeldete Fälle invasiver Pneumokokken-Erkrankungen (Invasive Pneumokokken Disease, IPD) bei 2–17-Jährigen von Januar 2023 bis Mitte Dezember 2025; davon 18 Todesfälle im genannten Meldezeitraum [1]",
-        "Pneumokokken-Pneumonien sind in diesen IPD-Zahlen nicht erfasst. Krankenhausdiagnosedaten bilden die tatsächliche Krankheitslast nur unvollständig ab. [4]",
-        "Kinder mit definierten Risikofaktoren tragen ein deutlich erhöhtes Risiko für invasive Pneumokokken-Erkrankungen. [1]",
+        "Zur medizinischen Einordnung: 685 gemeldete Fälle invasiver Pneumokokken-Erkrankungen (IPD) bei 2–17-Jährigen von Januar 2023 bis Mitte Dezember 2025; davon 18 Todesfälle im genannten Meldezeitraum [1]",
+        "Nicht-bakteriämische Pneumonien sind in diesen IPD-Zahlen nicht erfasst. Krankenhausdiagnosedaten bilden die tatsächliche Krankheitslast nur unvollständig ab. [4]",
+        "Kinder mit definierten Risikofaktoren tragen ein deutlich erhöhtes Risiko für invasive Pneumokokken-Erkrankungen. Eine US-amerikanische Abrechnungsdatenanalyse zeigt bei 2- bis 17-Jährigen mit mindestens einer Grunderkrankung ein 4,8- bis 17,8-fach erhöhtes Risiko, aufgrund einer IPD medizinisch behandelt zu werden. [1]",
         "Impfstatus, Risikoprofil und nächster fälliger Impftermin gemeinsam prüfen."
       ]
     },
@@ -213,8 +218,8 @@ export const project = {
       zoomable: true,
       paragraphs: [
         "Streptococcus pneumoniae kann den oberen Respirationstrakt asymptomatisch besiedeln. Kinder unter 5 Jahren sind das wichtigste Reservoir; 40–60 % dieser Altersgruppe sind kolonisiert und tragen damit wesentlich zur Transmission bei. [1]",
-        "Das klinische Spektrum reicht von häufigeren Manifestationen wie akuter Otitis media und Pneumonie bis zu selteneren, aber potenziell besonders schweren invasiven Pneumokokken-Erkrankungen (Invasive Pneumokokken Disease, IPD) wie Bakteriämie/Sepsis und Meningitis. [1,4]",
-        "Pneumokokken-Pneumonien sind in IPD-Zahlen nicht erfasst; zugleich ist die tatsächliche Krankheitslast nur unvollständig abbildbar. Präventionsentscheidungen orientieren sich daher an Alter, Impfstatus und individuellem Risikoprofil. [1,2,4]"
+        "Das klinische Spektrum reicht von häufigeren Manifestationen wie akuter Otitis media und nicht-bakteriämischer Pneumonie bis zu selteneren, aber potenziell besonders schweren invasiven Pneumokokken-Erkrankungen (IPD) wie Bakteriämie/Sepsis, bakteriämischer Pneumonie und Meningitis. [1,4]",
+        "Nicht-bakteriämische Pneumonien sind in IPD-Zahlen nicht erfasst; zugleich ist die tatsächliche Krankheitslast nur unvollständig abbildbar. Präventionsentscheidungen orientieren sich daher an Alter, Impfstatus und individuellem Risikoprofil. [1,2,4]"
       ],
       quote: "Von der asymptomatischen Besiedelung bis zur invasiven Erkrankung reicht ein breites klinisches Spektrum – entscheidend sind Prävention und Risikoorientierung. [1,2,4]"
     },
@@ -228,7 +233,7 @@ export const project = {
       background: "/assets/backgrounds/04_serotypenlandschaft_wandel-bg.jpg",
       focal: "right center",
       inlineImage: "/assets/images/04_serotypen_im_wandel.png",
-      inlineImageAlt: "Arbeitsgrafik zu Impfprogramm, Serotypenverschiebung und Surveillance",
+      inlineImageAlt: "Arbeitsgrafik zu Impfprogramm, Serotypenverschiebung und Surveillance; Serotyp 3 bei 2- bis 17-Jährigen, 2023–2025, n = 104",
       tone: "light",
       align: "left",
       kind: "standard",
@@ -236,8 +241,8 @@ export const project = {
       zoomable: true,
       paragraphs: [
         "Pneumokokken weisen eine große Serotypenvielfalt auf. Impfprogramme können die Serotypenverteilung beeinflussen: Erkrankungen durch abgedeckte Serotypen können tendenziell zurückgehen, während andere Serotypen relativ an Bedeutung gewinnen. Eine kontinuierliche Surveillance ist deshalb erforderlich. [8]",
-        "In den deutschen Meldedaten 2023–2025 lag für 104 Fälle invasiver Pneumokokken-Erkrankungen (Invasive Pneumokokken Disease, IPD) bei 2–17-Jährigen eine Serotypangabe vor. 50 % entfielen auf PCV13-Serotypen; Serotyp 3 war mit 24 % der häufigste einzelne Serotyp. Wegen der kleinen Fallzahlen ist die Interpretation mit Vorsicht vorzunehmen. [1]",
-        "Eine 2026 publizierte bundesweite Surveillanceanalyse für 2017–2024 zeigt bei Kindern und Jugendlichen <18 Jahren eine dynamische Serotypenverteilung. Serotyp 3 persistierte über den Beobachtungszeitraum und bleibt damit ein relevantes Beispiel für die Notwendigkeit kontinuierlicher Surveillance. [8]",
+        "In den deutschen Meldedaten 2023–2025 lag für 104 Fälle invasiver Pneumokokken-Erkrankungen (IPD) bei 2–17-Jährigen eine Serotypangabe vor. 50 % entfielen auf PCV13-Serotypen; Serotyp 3 war mit 24 % der häufigste einzelne Serotyp. Serotyp 3 ist in PCV13, PCV15 und PCV20 enthalten, stellt jedoch aufgrund seiner besonderen biologischen Eigenschaften weiterhin eine Herausforderung für die Impfprävention dar. Wegen der kleinen Fallzahlen ist die Interpretation mit Vorsicht vorzunehmen. [1,9,10]",
+        "Eine 2026 publizierte bundesweite Surveillanceanalyse für 2017–2024 zeigt bei Kindern und Jugendlichen <18 Jahren eine dynamische Serotypenverteilung. Serotyp 3 persistierte über den Beobachtungszeitraum und bleibt damit ein relevantes Beispiel für die Notwendigkeit kontinuierlicher Surveillance. Nach der COVID-19-Pandemie wurde ein Wiederanstieg invasiver Pneumokokken-Erkrankungen durch PCV13-Serotypen beobachtet, den die Autoren mit möglicherweise unzureichenden Impfquoten in Verbindung bringen. Zudem nahm insbesondere bei Kindern unter zwei Jahren der nicht durch die derzeit verfügbaren Pneumokokken-Konjugatimpfstoffe abgedeckte Serotyp 38 zu – ein möglicher Hinweis auf ein Serotypen-Replacement. [8]",
         "Serotypenverteilungen und theoretisch impfpräventable Anteile sind epidemiologische Kenngrößen. Sie sind nicht mit klinischer Impfstoffwirksamkeit gleichzusetzen und ersetzen nicht die alters- und indikationsspezifische STIKO-Empfehlung. [1,2,8]"
       ],
       quote: "Serotypenabdeckung ist eine epidemiologische Kenngröße – keine Rangliste der Impfstoffe. [1,8]"
@@ -248,11 +253,11 @@ export const project = {
       nav: "Impfstoffe & Serotypen",
       kicker: "Impfstoffe und Serotypendynamik",
       title: "Impfstoffe und Serotypenabdeckung einordnen",
-      subtitle: "PCV13 und PCV15 im Kontext ihrer Serotypenzusammensetzung und der STIKO-Empfehlung.",
+      subtitle: "PCV13, PCV15 und PCV20 im Kontext ihrer Serotypenzusammensetzung und der STIKO-Empfehlung.",
       background: "/assets/backgrounds/05_pcv15_erweiterung-bg.jpg",
       focal: "left center",
       inlineImage: "/assets/images/05_valenz_evidenz.png",
-      inlineImageAlt: "Arbeitsgrafik zur neutralen Einordnung von PCV13 und PCV15, Serotypenabdeckung, Immunogenität, Epidemiologie und klinischem Nutzen",
+      inlineImageAlt: "Arbeitsgrafik zur neutralen Einordnung von PCV13, PCV15 und PCV20, Serotypenabdeckung, Immunogenität, Epidemiologie und klinischem Nutzen",
       tone: "dark",
       align: "right",
       kind: "standard",
@@ -260,9 +265,9 @@ export const project = {
       zoomable: true,
       paragraphs: [
         "Für die Standardimpfung gegen Pneumokokken im Säuglingsalter empfiehlt die STIKO einen Pneumokokken-Konjugatimpfstoff und keinen bestimmten Impfstoff; PCV13 und PCV15 können für die Grundimmunisierung eingesetzt werden. [2,4]",
-        "PCV13 umfasst die Serotypen 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F und 23F. PCV15 enthält diese 13 Serotypen sowie zusätzlich 22F und 33F. [4,9]",
-        "Die STIKO bewertet den zusätzlichen Nutzen von PCV15 gegenüber PCV13 unter Berücksichtigung der Serotypenverteilung als gering; für die Standardimpfung werden beide Impfstoffe ohne Produktpräferenz eingesetzt. [4]",
-        "Für Kinder und Jugendliche von 2 bis einschließlich 17 Jahren mit definierten Risikofaktoren gilt seit 2026 eine eigene STIKO-Indikationsimpfung mit PCV20. [1,2]"
+        "PCV13 umfasst die Serotypen 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F und 23F. PCV15 enthält diese 13 Serotypen sowie zusätzlich 22F und 33F. [4,9] PCV20 enthält die 15 Serotypen von PCV15 sowie zusätzlich 8, 10A, 11A, 12F und 15B. [10]",
+        "In ihrer Stellungnahme von 2023 bewertete die STIKO den zusätzlichen Nutzen von PCV15 gegenüber PCV13 unter Berücksichtigung der damaligen Serotypenverteilung als gering. [4] Für die Standardimpfung werden beide Impfstoffe weiterhin ohne Produktpräferenz eingesetzt. [2,4]",
+        "Die STIKO sieht die möglichen Vorteile einer Grundimmunisierung mit PCV20 bei gleichzeitiger Rückkehr zum 3+1-Schema für alle Säuglinge derzeit nicht ausreichend belegt. [3] Für Kinder und Jugendliche von 2 bis einschließlich 17 Jahren mit definierten Risikofaktoren gilt seit 2026 eine eigene STIKO-Indikationsimpfung mit PCV20. [1,2]"
       ],
       quote: "Serotypenabdeckung ist ein relevanter Aspekt der Impfstoffeinordnung; für die Impfentscheidung bleibt die jeweils aktuelle STIKO-Empfehlung maßgeblich. [1,2,4]"
     },
@@ -352,14 +357,14 @@ export const project = {
       background: "/assets/backgrounds/08_risikokinder_profile-bg.jpg",
       focal: "right center",
       inlineImage: "/assets/images/08_risikogruppen.png",
-      inlineImageAlt: "Arbeitsgrafik zu den drei STIKO-Risikogruppen und zusätzlichen Faktoren der individuellen Risikobewertung",
+      inlineImageAlt: "Arbeitsgrafik zu den drei STIKO-Risikogruppen, Asthma ohne Einschränkung nach Schweregrad und zusätzlichen Faktoren der individuellen Risikobewertung",
       tone: "light",
       align: "left",
       kind: "standard",
       long: true,
       zoomable: true,
       paragraphs: [
-        "Kinder und Jugendliche mit bestimmten Risikofaktoren tragen ein erhöhtes Risiko für invasive Pneumokokken-Erkrankungen (Invasive Pneumokokken Disease, IPD). Die STIKO unterscheidet drei Gruppen von Risikofaktoren. [1,2]",
+        "Kinder und Jugendliche mit bestimmten Risikofaktoren tragen ein erhöhtes Risiko für invasive Pneumokokken-Erkrankungen (IPD). Die STIKO unterscheidet drei Gruppen von Risikofaktoren. [1,2]",
         "Für die praktische Impfplanung sind neben der zugrunde liegenden STIKO-Indikation insbesondere Alter, dokumentierter Impfstatus, Therapie beziehungsweise Immunsuppression sowie gegebenenfalls geplante Interventionen zu berücksichtigen."
       ],
       numberedVariant: "cards",
@@ -369,7 +374,7 @@ export const project = {
         "Anatomische oder fremdkörperassoziierte Risiken für eine Pneumokokken-Meningitis"
       ],
       paragraphsAfter: [
-        "Eine Immunsuppression kann durch die Erkrankung selbst oder durch eine immunsuppressive Therapie bedingt sein. Bei geplanten Interventionen wie Splenektomie oder Cochlea-Implantation soll die Impfung möglichst vor der Intervention erfolgen. Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt. [1,2]",
+        "Eine Immunsuppression kann durch die Erkrankung selbst oder durch eine immunsuppressive Therapie bedingt sein. Bei geplanten Interventionen wie Splenektomie oder Cochlea-Implantation soll die Impfung möglichst vor der Intervention erfolgen. Die Pneumokokken-Impfung soll möglichst vor Beginn einer immunsuppressiven Therapie erfolgen. Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt, ohne Einschränkung nach Schweregrad. [1,2]",
         "Bei gemeinsamer Betreuung durch pädiatrische und weitere fachärztliche Praxen sollten Impfstatus, Zuständigkeit und notwendige Folgetermine transparent dokumentiert und kommuniziert werden."
       ],
       quote: "Zuerst die STIKO-Indikation klären – anschließend Alter, Vorimpfungen, Therapie und Versorgungssituation in die Umsetzung einbeziehen. [1,2]"
@@ -392,7 +397,7 @@ export const project = {
       zoomable: true,
       paragraphs: [
         "Seit Januar 2026 empfiehlt die STIKO für Kinder und Jugendliche im Alter von 2 bis einschließlich 17 Jahren mit definierten Risikofaktoren PCV20 als Indikationsimpfung. Die alleinige Anwendung von PPSV23 beziehungsweise das bisherige sequenzielle Schema wird für diese Gruppe nicht mehr empfohlen. [1,2]",
-        "Etwa 70 % der Fälle invasiver Pneumokokken-Erkrankungen (Invasive Pneumokokken Disease, IPD) bei 2- bis 17-jährigen Kindern und Jugendlichen werden Serotypen zugeordnet, die in PCV20 enthalten sind. Die aktualisierte Empfehlung vereinfacht zugleich die bisherige sequenzielle Impfstrategie. [1]"
+        "Etwa 70 % der Fälle invasiver Pneumokokken-Erkrankungen (IPD) bei 2- bis 17-jährigen Kindern und Jugendlichen werden Serotypen zugeordnet, die in PCV20 enthalten sind. Die aktualisierte Empfehlung vereinfacht zugleich die bisherige sequenzielle Impfstrategie. [1]"
       ],
       highlight: "Ungeimpfte Risikokinder erhalten PCV20. Nach mindestens einer früheren Dosis PCV13 oder PCV15 soll PCV20 im Abstand von 1 Jahr erfolgen. Nach früherer PPSV23-Impfung beziehungsweise früherem sequenziellen Schema gilt grundsätzlich ein Abstand von 6 Jahren; bei ausgeprägter Immundefizienz kann bereits nach 1 Jahr mit PCV20 geimpft werden. [1,2]",
       paragraphsAfter: [
@@ -463,7 +468,7 @@ export const project = {
             "Ausgangssituation: Ein Kind im Alter von ≥2 Jahren mit Asthma bronchiale wird in der Praxis betreut.",
             "Frage: Welche Pneumokokken-Impfung ist nach STIKO indiziert und welche Vorimpfungen sind zu berücksichtigen?"
           ],
-          answer: "Antwort: Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt. Bei Kindern ab 2 Jahren mit dieser Indikation wird PCV20 empfohlen; Vorimpfungen und Impfstatus sind zu berücksichtigen. [1,2]"
+          answer: "Antwort: Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt, ohne Einschränkung nach Schweregrad. Bei Kindern ab 2 Jahren mit dieser Indikation wird PCV20 empfohlen; Vorimpfungen und Impfstatus sind zu berücksichtigen. [1,2]"
         },
         {
           id: "case-c",
@@ -472,7 +477,7 @@ export const project = {
             "Ausgangssituation: Ein Kind im Alter von ≥2 Jahren mit Psoriasis erhält beziehungsweise beginnt eine immunsuppressive Therapie.",
             "Frage: Welche Bedeutung haben Grunderkrankung, Therapie und daraus resultierende Immunsuppression für die Risikobewertung und die Impfplanung?"
           ],
-          answer: "Antwort: Für die STIKO-Indikation ist hier insbesondere die immunsuppressive Therapie relevant. Alter, Impfstatus, Vorimpfungen und der Zeitpunkt der Therapie sind in die Impfplanung einzubeziehen; bei vorliegender Indikation wird ab 2 Jahren PCV20 empfohlen. [1,2]"
+          answer: "Antwort: Für die STIKO-Indikation ist hier insbesondere die immunsuppressive Therapie relevant. Alter, Impfstatus, Vorimpfungen und der Zeitpunkt der Therapie sind in die Impfplanung einzubeziehen; bei vorliegender Indikation wird ab 2 Jahren PCV20 empfohlen. Die Pneumokokken-Impfung soll möglichst vor Beginn einer immunsuppressiven Therapie erfolgen. [1,2]"
         },
         {
           id: "case-d",
@@ -481,7 +486,7 @@ export const project = {
             "Ausgangssituation: Ein Kind im Alter von ≥2 Jahren hat ein Cochlea-Implantat beziehungsweise eine Implantation ist geplant.",
             "Frage: Welche Vorimpfungen sind dokumentiert und welche weiteren Schritte sind nach aktueller STIKO erforderlich?"
           ],
-          answer: "Antwort: Ein Cochlea-Implantat gehört zu den anatomischen beziehungsweise fremdkörperassoziierten Risiken für eine Pneumokokken-Meningitis. Bei Personen ab 2 Jahren mit dieser Indikation wird PCV20 empfohlen; die Impfung soll möglichst vor der Intervention erfolgen. Vorimpfungen und Impfabstände sind zu berücksichtigen. [1,2]"
+          answer: "Antwort: Ein Cochlea-Implantat gehört zu den anatomischen beziehungsweise fremdkörperassoziierten Risiken für eine Pneumokokken-Meningitis. Bei Personen ab 2 Jahren mit dieser Indikation wird PCV20 empfohlen; die Impfung soll möglichst vor der Intervention erfolgen. Vorimpfungen und Impfabstände sind zu berücksichtigen. Bei Kindern unter zwei Jahren erfolgt die altersgerechte Standard-Grundimmunisierung. [1,2] Steht die Implantation unmittelbar bevor und kann der empfohlene Impfabstand nicht eingehalten werden, sollte das weitere Vorgehen individuell mit dem implantierenden Zentrum abgestimmt werden."
         }
       ],
       quote: "Ausgangssituation, konkrete Frage und nächster Schritt – die Fälle übertragen die Empfehlung in typische Versorgungssituationen."
@@ -492,28 +497,48 @@ export const project = {
       nav: "CME vertiefen",
       kicker: "CME vertiefen",
       title: "Pneumokokken-Impfung bei Kindern – Fachwissen vertiefen",
-      subtitle: "Zwei Experten, klinische Einordnung, Fallbeispiele und Lernerfolgskontrolle.",
+      subtitle: "Zwei Fortbildungsteile, klinische Einordnung, Fallbeispiele und Lernerfolgskontrolle.",
       background: "/assets/backgrounds/12_cme_fachwissen-bg.jpg",
       focal: "right center",
       inlineImage: "/assets/images/12_cme_cta_mockup.png",
-      inlineImageAlt: "Arbeitsmockup für den CTA zum CME-Modul Pneumokokken-Impfung bei Kindern",
+      inlineImageAlt: "Titelbild zur Pneumokokken-Impfung bei Kindern: medizinisches Personal und Kinder in einer kinderfreundlichen Praxis",
+      disableGraphicOpen: true,
       tone: "light",
       align: "left",
       kind: "cta",
       long: true,
       paragraphs: [
-        "Sie möchten die Einordnung von frühestmöglichem Impfschutz, Serotypen, Impfstoffkonzepten und Risikokonstellationen vertiefen? Im CME-Modul „Pneumokokken-Impfung bei Kindern“ führen zwei pädiatrische Experten von der Evidenz zur konkreten Versorgungssituation.",
-        "Die CME verbindet drei Perspektiven: Standardimpfung und frühestmöglicher Schutz im Säuglingsalter, Impfstoffkonzepte und sich wandelnde Serotypen-Epidemiologie sowie Risikokinder, Indikationsimpfung und individuelle Versorgungssituationen. Praxisfälle übertragen diese Themen in den kinderärztlichen Alltag."
+        "Vertiefen Sie Ihr Wissen zu Serotypen, Impfstrategien und Risikokonstellationen. Die beiden Referenten verbinden impfmedizinische Evidenz mit klinischen Fragestellungen und individueller Impfentscheidung. Praxisfragen und ein fortgeführtes Fallbeispiel unterstützen den Transfer in den Versorgungsalltag."
       ],
+      expertsHeading: "Ihre Referenten",
+      experts: [
+        {
+          name: "Dr. med. Michael Horn",
+          role: "Facharzt für Kinder- und Jugendmedizin",
+          part: "Teil 1",
+          focus: "Standardimpfung und frühe Weichenstellung",
+          image: "/assets/images/12_expert_horn.webp",
+          alt: "Porträt von Dr. med. Michael Horn"
+        },
+        {
+          name: "Dr. med. Robert Wagner, PhD",
+          role: "Kinder- und Jugendmedizin · Kinder-, Jugend- und EMAH-Kardiologie",
+          part: "Teil 2",
+          focus: "Neue STIKO-Empfehlung zu Pneumokokken: PCV20-Indikationsimpfung bei Kindern und Jugendlichen mit Risikofaktoren",
+          image: "/assets/images/12_expert_wagner.webp",
+          alt: "Porträt von Dr. med. Robert Wagner"
+        }
+      ],
+      topicsHeading: "Diese Themen erwarten Sie",
       bullets: [
-        "Standardimpfung im Säuglingsalter, frühestmöglicher Impfschutz und Versorgungslücken",
-        "Impfstoffkonzepte, Serotypenabdeckung und sich wandelnde Epidemiologie",
-        "Risikokinder, Indikationsimpfung und individuelle Versorgungssituationen",
-        "aktuelle STIKO 2026, Impfintervalle, Praxisfälle und FAQ [2]",
-        "Lernerfolgskontrolle"
+        "Krankheitslast, Serotypenverteilung und Serotype Replacement; Konjugatprinzip, Impfstoffgenerationen, Serotypenabdeckung und Wirksamkeitsdaten",
+        "Aktuelle STIKO 2026: Grundimmunisierung, Frühgeborenen- und Nachholschemata",
+        "Impfquote, Impfstatus, Terminvergabe, Recall und Dokumentation; Elternberatung, Impfreaktionen und Impfhindernisse",
+        "Risikokinder früh erkennen, Risikogruppen differenzieren und Impfentscheidungen ab zwei Jahren ableiten",
+        "Vorimpfungen mit PCV oder PPSV23, fallbezogene Impfplanung, Praxisfälle und FAQ"
       ],
-      badges: ["2 Expertenvorträge", "geplant 2–3 CME-Punkte*", "Lernerfolgskontrolle"],
-      note: "* Die CME-Punkte sind abhängig vom finalen Vortrags- und Lernumfang und stehen bis zur Zertifizierung unter Vorbehalt. Der Button führt derzeit auf den Gelbe-Liste Campus.",
+      badges: ["2 Fortbildungsteile", "3 CME-Punkte* (zertifiziert)", "Verfügbar bis 19.12.2027"],
+      note: "* Die 3 CME-Punkte erhalten Sie nach dem Lernen mit dem Videomaterial und dem Bestehen des Wissenstests mit 10 Fragen (mindestens 70 % richtige Antworten).",
       primaryCta: {
         label: "Jetzt CME-Fortbildung starten",
         url: "https://campus.gelbe-liste.de/",
