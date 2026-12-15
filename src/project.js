@@ -56,7 +56,7 @@ export const project = {
     analyticsPage: "med-i-scroll-pneumokokken-update-kinder", // Legacy-Alias
     analyticsChapter1: "paediatrie-impfpraevention", // Legacy-Alias
     projectId: "pneumokokken-update-kinder",
-    contentVersion: "v0.43",
+    contentVersion: "v0.45",
     analytics: {
       page: "med.i.scroll | Pneumokokken-Impfung bei Kindern",
       pageType: "med.i.scroll",
@@ -71,8 +71,8 @@ export const project = {
     pdfFileName: "Pneumokokken-Update-Kinder_Gelbe-Liste.pdf",
     pdfSubject: "Pneumokokken-Impfung bei Kindern | Gelbe Liste",
     pdfAuthor: "Vidal MMI Germany GmbH",
-    // Arbeitsstand: vor Go-live durch die direkte Modul-URL ersetzen.
-    cmeUrl: "https://campus.gelbe-liste.de/"
+    // Direkte URL der CME-Fortbildung.
+    cmeUrl: "https://campus.gelbe-liste.de/kurs/pneumokokken-impfung-kinder"
   },
 
   sources: [
@@ -125,6 +125,11 @@ export const project = {
       id: "EMA-2",
       text: "European Medicines Agency: Prevenar 20 – EPAR. Produktinformation, Abschnitt 2 (qualitative und quantitative Zusammensetzung).",
       url: "https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20"
+    },
+    {
+      id: "RKI-5",
+      text: "Robert Koch-Institut: RKI-Ratgeber Pneumokokken, invasive Infektion. Epidemiologisches Bulletin 8/2026;3–11. Veröffentlicht am 19.02.2026.",
+      url: "https://doi.org/10.25646/13750"
     },
   ],
 
@@ -193,6 +198,10 @@ export const project = {
         { value: "52,5 %", label: "der Frühgeborenen der Geburtskohorte 2020 hatten bis 24 Monate eine vollständige PCV-Impfserie erhalten [7]" }
       ],
       quote: "Eine vollständige und möglichst frühzeitige Immunisierung bleibt ein zentrales Versorgungsziel. [6,7]",
+      takeaway: {
+        lead: "Mehr als jedes vierte Kind ist im Alter von 24 Monaten noch nicht vollständig gegen Pneumokokken geimpft.",
+        text: "[6] Eine vollständige und zeitgerechte Immunisierung gemäß STIKO-Empfehlung ist sowohl für den individuellen Schutz vor invasiven Pneumokokken-Erkrankungen als auch zur Reduktion der Erregerübertragung von Bedeutung. [2,11]"
+      },
       bullets: [
         "Zur medizinischen Einordnung: 685 gemeldete Fälle invasiver Pneumokokken-Erkrankungen (IPD) bei 2–17-Jährigen von Januar 2023 bis Mitte Dezember 2025; davon 18 Todesfälle im genannten Meldezeitraum [1]",
         "Nicht-bakteriämische Pneumonien sind in diesen IPD-Zahlen nicht erfasst. Krankenhausdiagnosedaten bilden die tatsächliche Krankheitslast nur unvollständig ab. [4]",
@@ -374,7 +383,7 @@ export const project = {
         "Anatomische oder fremdkörperassoziierte Risiken für eine Pneumokokken-Meningitis"
       ],
       paragraphsAfter: [
-        "Eine Immunsuppression kann durch die Erkrankung selbst oder durch eine immunsuppressive Therapie bedingt sein. Bei geplanten Interventionen wie Splenektomie oder Cochlea-Implantation soll die Impfung möglichst vor der Intervention erfolgen. Die Pneumokokken-Impfung soll möglichst vor Beginn einer immunsuppressiven Therapie erfolgen. Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt, ohne Einschränkung nach Schweregrad. [1,2]",
+        "Eine Immunsuppression kann durch die Erkrankung selbst oder durch eine immunsuppressive Therapie bedingt sein. Bei geplanten Interventionen wie Splenektomie oder Cochlea-Implantation soll die Impfung möglichst vor der Intervention erfolgen. Ebenso vor Beginn einer immunsuppressiven Therapie. Asthma bronchiale ist in der STIKO als Beispiel einer chronischen Erkrankung der Atmungsorgane mit erhöhter gesundheitlicher Gefährdung aufgeführt, ohne Einschränkung nach Schweregrad. [1,2]",
         "Bei gemeinsamer Betreuung durch pädiatrische und weitere fachärztliche Praxen sollten Impfstatus, Zuständigkeit und notwendige Folgetermine transparent dokumentiert und kommuniziert werden."
       ],
       quote: "Zuerst die STIKO-Indikation klären – anschließend Alter, Vorimpfungen, Therapie und Versorgungssituation in die Umsetzung einbeziehen. [1,2]"
@@ -541,7 +550,7 @@ export const project = {
       note: "* Die 3 CME-Punkte erhalten Sie nach dem Lernen mit dem Videomaterial und dem Bestehen des Wissenstests mit 10 Fragen (mindestens 70 % richtige Antworten).",
       primaryCta: {
         label: "Jetzt CME-Fortbildung starten",
-        url: "https://campus.gelbe-liste.de/",
+        url: "https://campus.gelbe-liste.de/kurs/pneumokokken-impfung-kinder",
         destinationId: "cme-pneumokokken-kinder"
       }
     },
@@ -559,7 +568,7 @@ export const project = {
       long: true,
       primaryCta: {
         label: "Aktuelle STIKO-Empfehlungen öffnen",
-        url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Empfehlungen/empfehlungen-node.html"
+        url: "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfungen-A-Z/Pneumokokken/pneumokokken-node.html"
       },
       pdfCtaLabel: "Inhalte als PDF erstellen"
     },
